@@ -2,11 +2,11 @@
 
 **Student:** Dez Kennedy  
 **Course:** GIST 604B – Open Source GIS  
-**Module:** Module 4 – PostGIS Database Orchestration  
+**Module 4:** PostGIS Database Orchestration  
 **University of Arizona**  
 
 # Project Description
-Repository for working with spatial data using PostgreSQL and PostGIS. This project used to setup a PostGIS environment and import shapefiles as spatial datasets. This project uses SQL queries to answer questions using the New York City database in a POstGIS environment.
+This project demonstrates working with spatial data using PostgreSQL and PostGIS.  It is used to setup a PostGIS environment and import shapefiles as spatial datasets. It also uses SQL queries to answer questions using the New York City database in a POstGIS environment.
 
 # Tools & Technologies
 - PostGIS
